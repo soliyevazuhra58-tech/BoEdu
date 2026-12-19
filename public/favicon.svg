@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#172B4D"/>
+  <!-- Outer book wings -->
+  <path d="M12 20H16V43C20.5 41.8 25.5 42.3 30.5 45.2V48.8C25.2 45.5 19.6 44.8 12 46.2V20Z" fill="#FFFFFF"/>
+  <path d="M52 20H48V43C43.5 41.8 38.5 42.3 33.5 45.2V48.8C38.8 45.5 44.4 44.8 52 46.2V20Z" fill="#0D9488"/>
+  <!-- Inner pages -->
+  <path d="M19 16.5C24 16.5 28.4 18.4 31 22V42C28 39.2 23.8 38.2 19 38.6V16.5Z" fill="#FFFFFF"/>
+  <path d="M45 16.5C40 16.5 35.6 18.4 33 22V42C36 39.2 40.2 38.2 45 38.6V16.5Z" fill="#0D9488"/>
+  <!-- Upward progress arrow cut through right page -->
+  <path d="M29 44.5L39.5 31.5L36.5 29L45.5 25.5L43.5 35L41 32.8L32 45.5" fill="#172B4D" stroke="#172B4D" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M31.5 43.2L39.6 32.2L37.4 30.3L44.2 27.6L42.8 34.4L40.8 32.7L33 44.2Z" fill="#2DD4BF"/>
+</svg>

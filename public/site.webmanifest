@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "BoEdu — Learn. Practice. Achieve.",
+  "short_name": "BoEdu",
+  "description": "O‘zbekiston uchun bepul zamonaviy ta’lim ekotizimi: 200+ batafsil darslar, 1000+ test banki, imtihonlar va oflayn rejim.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#172B4D",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BoEdu",
+  "description": "BoEdu — Learn. Practice. Achieve. O‘zbekiston uchun zamonaviy bepul ta’lim ekotizimi: kurslar, video darslar, 500+ savollar bazasi, imtihonlar, tahlillar va sertifikatlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

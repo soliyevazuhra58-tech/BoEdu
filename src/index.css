@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-950: #0F1D36;
+  --color-navy-900: #172B4D;
+  --color-navy-800: #1E3A68;
+  --color-navy-700: #2A4B82;
+  --color-navy-600: #3B5F9E;
+
+  --color-emerald-brand: #0F766E;
+  --color-emerald-accent: #0D9488;
+  --color-emerald-soft: #ECFDF5;
+  --color-teal-soft: #F0FDFA;
+
+  --color-canvas: #FFFFFF;
+  --color-surface: #F5F7FA;
+  --color-surface-alt: #EDF1F6;
+  --color-ink: #1E293B;
+  --color-ink-muted: #526071;
+  --color-ink-subtle: #64748B;
+  --color-line: #E2E8F0;
+  --color-line-strong: #CBD5E1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    -webkit-text-size-adjust: 100%;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  button, a, select, input, textarea {
+    touch-action: manipulation;
+  }
+}
+
+.boedu-lesson-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 240px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.katex-display {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+  max-width: 100%;
+}
+
+.boedu-prose .katex-display {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.75rem;
+  font-size: 1.05em;
+  color: #0F172A;
+}
+
+.boedu-prose .katex {
+  font-size: 1.03em;
+}
+
+.boedu-inline-md .katex-display {
+  display: block;
+  margin: 0.6rem 0;
+  padding: 0.65rem 0.9rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.65rem;
+}
+
+/* Compositor-only smooth BoEdu animations */
+@keyframes boeduFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes boeduFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes boeduSlideDown {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes boeduSlideInLeft {
+  from {
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes boeduScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.boedu-page-enter {
+  animation: boeduFadeUp 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.boedu-hero-enter {
+  animation: boeduFadeUp 0.52s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.boedu-hero-enter-delay {
+  animation: boeduFadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.boedu-hero-media {
+  animation: boeduScaleIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+.boedu-drawer-left {
+  animation: boeduSlideInLeft 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.boedu-dropdown-enter {
+  animation: boeduSlideDown 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.boedu-backdrop-enter {
+  animation: boeduFadeIn 0.2s ease-out both;
+}
+
+.boedu-card-interactive {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s ease,
+    box-shadow 0.22s ease;
+}
+.boedu-card-interactive:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: 0 10px 24px -14px rgba(23, 43, 77, 0.18);
+}
+.boedu-card-interactive:active {
+  transform: translate3d(0, -1px, 0) scale(0.99);
+}
+
+/* Crisp custom scrollbars for classroom sidebars and tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only-cert {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    margin: 0 auto !important;
+  }
+}
